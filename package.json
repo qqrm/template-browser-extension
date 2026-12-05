@@ -12,7 +12,7 @@
   },
   "devDependencies": {
     "adm-zip": "0.6.1",
-    "bestzip": "4.0.4",
+    "bestzip": "4.0.5",
     "web-ext": "10.8.0"
   },
   "overrides": {
